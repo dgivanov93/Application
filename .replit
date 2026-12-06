@@ -1,0 +1,8 @@
+# Replit configuration for AeroLoad 3D.
+# Press the green "Run" button: it installs dependencies and starts the dev server.
+run = "npm install && npm run dev"
+modules = ["nodejs-22"]
+
+[[ports]]
+localPort = 5173
+externalPort = 80
